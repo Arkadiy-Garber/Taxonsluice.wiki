@@ -1,7 +1,8 @@
 _Note: All code and data files below are found in the TaxonSluice GitHub subdirectory "mock_dataset"._
 
 The mock “OTU table” represents an analyses of a marine sediment environment. The dataset is comprised of three independent environmental samples (Sample A-C) along with 3 sample-specific blanks (Blank A-C). Each blank and sample are paired alphabetically (The bank for Sample_A is Blank_A, etc.) and are color-paired below (**Table 1**). 
-![](https://github.com/Arkadiy-Garber/taxonsluice/blob/master/mock-dataset/table1.png)
+
+
 
 Running this dataset through TaxonSluice produced the following results (summarized below in **Table 2**):
 ![](https://github.com/Arkadiy-Garber/taxonsluice/blob/master/mock-dataset/table2.png)
