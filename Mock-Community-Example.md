@@ -5,10 +5,12 @@ The mock “OTU table” represents an analyses of a marine sediment environment
 
 
 Running this dataset through TaxonSluice produced the following results (summarized below in **Table 2**):
-![](https://github.com/Arkadiy-Garber/taxonsluice/blob/master/mock-dataset/table2.png)
+
+
 
 OTUs 00006 and 00009 are automatically removed because they are exclusive to blank samples. OTUs 00002, 00004, 00005, 00007, 00008, and 00010 are flagged as potential contaminants. Lastly, based on three independent criteria, only OTUs 00001 & 00003 in this mock dataset are cleared as very unlikely to represent kit or environmental contaminants. The algorithm at this stage has removed certain contaminants only recovered from blanks and, based on user defined thresholds, it has also identified (flagged) potential contaminants. The user is provided a summary of the ten closest matches to the SILVA database for each flagged OTU (Table 3). It is now up to the user to decide to retain or remove, based on i) the percent identity of and similarity of sequence alignments and ii) the environmental information, if any, available for the OTU’s closest relatives in the SILVA database, each flagged OTU. This approach is also imperfect since the database may be biased towards highly sampled environments; however, in every instance, this step provides as much information as is currently available for the user to make decisions and, ultimately, gage the strength of their data.  
-![](https://github.com/Arkadiy-Garber/taxonsluice/blob/master/mock-dataset/table3.png)
+
+
 
 **Below we outline the rationale used to make a TaxonSluice-enabled decision on each of our flagged OTUs**    
 Flagged OTU00002: **Discard**- This OTU was present in two of three independent blank samples. In both instances its sequence abundance was within the same order of magnitude in both environmental samples and blanks. Close relatives were isolated from soil rather than marine habitats. The OTU was thus discarded from the dataset.    
@@ -18,4 +20,4 @@ Flagged OTU00007: **Keep**- The sequence abundance of this OTU is two orders les
 Flagged OTU00010: **Discard**- This OTU was present in two of three independent blank samples. In one instance, sequence abundance is within the same order of magnitude in an environmental samples and a blanks. Close relatives were isolated from soil rather than marine habitats. The OTU was thus discarded from the dataset. 
 
 Our final, TaxonSluice parsed and user pared, “clean” OTU table (omitting blanks) is show below (**Table 4**).
-![](https://github.com/Arkadiy-Garber/taxonsluice/blob/master/mock-dataset/table4.png)
+
