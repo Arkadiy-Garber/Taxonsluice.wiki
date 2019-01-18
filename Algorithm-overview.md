@@ -1,3 +1,5 @@
+![](https://github.com/Arkadiy-Garber/taxonsluice/blob/master/sluice-workflow.png)
+
 The TaxonSluice algorithm analyzes OTUs present in environmental samples for overlap with i) sample-specific blanks and ii) non-sample-specific blanks. This is not an automated solution against contaminants. Our tool provides a software assisted analysis where the user ultimately decides, based on multiple lines of evidence, if a specific flagged OTU will be retained or discarded. Our key algorithm steps and their rationale are summarized below. 
 
 
